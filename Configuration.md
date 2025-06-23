@@ -1,11 +1,12 @@
-**Discord Webhook Setup**
+
+### Discord Webhook Setup
 
 1. Go to your Discord server settings
 2. Navigate to **Integrations** → **Webhooks**
 3. Create a new webhook for your desired channel
 4. Copy the webhook URL
 
-**Environment Configuration**
+### Environment Configuration
 
 Add the following to your `.env` file:
 
@@ -26,12 +27,11 @@ ACTIVITY_LOG_LEVEL=info
 ACTIVITY_LOG_SEND_BOOTUP=false
 ```
 
-
-**SSL Configuration**
+### SSL Configuration
 
 By default, this package uses SSL verification when connecting to Discord webhooks. This is recommended for production environments.
 
-**For Production Environments (Default):**
+#### For Production Environments (Default):
 
 The package uses the following Guzzle configuration by default, which includes SSL verification:
 
@@ -43,7 +43,7 @@ $this->client = new Client([
 ]);
 ```
 
-**For Local Development or Troubleshooting:**
+#### For Local Development or Troubleshooting:
 
 If you're having connection issues in a local development environment or behind certain corporate firewalls, you may need to disable SSL verification temporarily:
 
@@ -61,7 +61,7 @@ $this->client = new Client([
 
 ⚠️ **IMPORTANT SECURITY WARNING**: Only disable SSL verification in local development environments. Never disable SSL verification in production as it makes your application vulnerable to man-in-the-middle attacks.
 
-**Test Your Integration**
+### Test Your Integration
 
 After configuration, test your webhook integration:
 
